@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+outputs/
+models/
+sample_videos/
+
+*.mp4
+*.json
+*.log
+
